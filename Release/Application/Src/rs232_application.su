@@ -1,0 +1,8 @@
+../Application/Src/rs232_application.c:166:9:Check_checksum	12	static
+../Application/Src/rs232_application.c:601:9:Create_Checksum	0	static
+../Application/Src/rs232_application.c:189:9:Parse_cmd	40	static
+../Application/Src/rs232_application.c:134:9:App_processCMD	24	static
+../Application/Src/rs232_application.c:613:9:Update_param	72	static
+../Application/Src/rs232_application.c:1258:9:CheckAndProcessCmd	24	static
+../Application/Src/rs232_application.c:1292:6:Moving_Average_Init	8	static
+../Application/Src/rs232_application.c:1308:8:Moving_Average_Compute	40	static

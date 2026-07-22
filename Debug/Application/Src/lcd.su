@@ -1,0 +1,5 @@
+../Application/Src/lcd.c:18:6:InitializeLCD	8	static
+../Application/Src/lcd.c:33:6:PrintStartMessage	8	static
+../Application/Src/lcd.c:42:6:UpdateLCD	312	static
+../Application/Src/lcd.c:178:6:ConcatArr	40	static
+../Application/Src/lcd.c:192:6:intToAscii	16	static

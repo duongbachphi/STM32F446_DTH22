@@ -1,0 +1,4 @@
+../Application/Src/dth22.c:21:6:microDelay	16	static
+../Application/Src/dth22.c:27:9:DHT22_Start	32	static
+../Application/Src/dth22.c:58:9:DHT22_Read	16	static
+../Application/Src/dth22.c:84:6:Update_DTH22	16	static
